@@ -5,7 +5,7 @@
 [![FaceNet](https://img.shields.io/badge/FaceNet--PyTorch-VGGFace2-00599C?style=for-the-badge)](https://github.com/timesler/facenet-pytorch)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
-> **Deep Learning (CS-405) Project**  
+> **Deep Learning Project**  
 > A high-performance, fine-grained multi-class face recognition and classification pipeline capable of identifying **7,000 distinct facial identities** using transfer learning with `InceptionResnetV1` (pretrained on `VGGFace2`).
 
 ---
@@ -105,11 +105,10 @@ The model exhibited rapid convergence, reaching over 74% validation accuracy by 
 ## 📁 Repository Structure
 
 ```
-├── shahliza-assignment-final.ipynb    # Main PyTorch Training & Evaluation Notebook
-├── Face_Classification_Report.pdf     # Detailed Project Report & Architectural Analysis
-├── submission_Shahliza.csv            # Final Test Predictions for Kaggle Competition
-├── .gitignore                         # Excluded cached files, checkpoints & environment
-└── README.md                          # Project Documentation
+├── classification_code.ipynb    # Main PyTorch Training & Evaluation Notebook
+├── submission.csv               # Test Predictions Output File
+├── .gitignore                   # Excluded cached files, checkpoints & environment
+└── README.md                    # Project Documentation
 ```
 
 ---
@@ -129,7 +128,7 @@ pip install torch torchvision facenet-pytorch pandas scikit-learn pillow tqdm ma
 ```
 
 ### 3. Run the Notebook
-Open and run `shahliza-assignment-final.ipynb` in Jupyter Notebook, JupyterLab, or Google Colab / Kaggle environment.
+Open and run `classification_code.ipynb` in Jupyter Notebook, JupyterLab, or Google Colab / Kaggle environment.
 
 ---
 
@@ -139,4 +138,3 @@ Open and run `shahliza-assignment-final.ipynb` in Jupyter Notebook, JupyterLab, 
 - **GitHub**: [@shahlizaahmed](https://github.com/shahlizaahmed)
 
 ---
-*Developed as part of CS-405 Deep Learning Assignment 2.*
